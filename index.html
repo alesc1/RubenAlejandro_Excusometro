@@ -1,82 +1,117 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
-    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="shortcut icon" href="img/money-mouth-face-svgrepo-com.svg" type="image/x-icon">
-    <link rel="stylesheet" href="estilos.css"> 
-    <title>Excusometro</title>
-    <style></style>
-    ç<a href=""></a>
+    <link rel="icon" href="img/money-mouth-face-svgrepo-com.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Excusómetro molón</title>
 </head>
-
 <body>
-    <header>
-        <section id="Volver-inicio">
-        <h1>Excusometro molón</h1>
-        <p>Excusas que necesitan supervision profesional</p>   
-        </section>
+    <header class="cabecera" id="inicio">
+        <div class="contenedor">
+            <img src="img/money-mouth-face-svgrepo-com.svg" alt="" width="64" height="64">
+            <h1>Excusómetro molón</h1>
+            <p>Excusas que necesitan supervisión profesional.</p>
+        </div>
     </header>
-    
-    <nav>
-        <a href="#que hacemos">Que hacemos</a>
-        <a href="#como-funciona">Como funciona</a>
-        <a href="#estado del sistema">Estado del sistema</a>
-        
+
+    <nav class="navegacion" aria-label="Navegación principal">
+        <a href="#que-hacemos">Qué hacemos</a>
+        <a href="#archivo">Archivo</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#registro">Registrar</a>
+        <a href="#estado">Estado</a>
     </nav>
 
-
-    <main>
-        <section id="que hacemos">
-            <h2>Que hacemos</h2>
-            <p>Analizamos y clasificamos excusas academicas</p>
-            <ul>
-                <li>Se me borro solo</li>
-                <li>Se lo comio el perro</li>
-                <li>Github no funcionaba</li>
-                <li>Me quede dormido</li>
-            </ul>
+    <main class="contenedor">
+        <section id="que-hacemos">
+            <h2>Qué hacemos</h2>
+            <p>Analizamos las excusas que llegan después de una entrega. Si hay pruebas, abrimos un expediente para comprobar qué pasó.</p>
         </section>
+
+        <section id="archivo">
+            <h2>Archivo de excusas</h2>
+            <div class="tarjetas">
+                <article>
+                    <h3>«Se me borró solo»</h3>
+                    <p>La carpeta existe, pero el trabajo ha desaparecido.</p>
+                    <a href="Paginas/expediente.html">Abrir expediente E-014</a>
+                </article>
+                <article>
+                    <h3>«Me quedé dormido»</h3>
+                    <p>La alarma sonó. Al menos eso dice el móvil.</p>
+                </article>
+                <article>
+                    <h3>«El aula virtual se colgó»</h3>
+                    <p>El botón de entregar se quedó cargando justo al final.</p>
+                </article>
+            </div>
+        </section>
+
         <section id="como-funciona">
-            <h2>Como funciona</h2>
-            <p>Recibimos la excusa la estudiamos y estimamos un veredicto</p>
+            <h2>Cómo funciona</h2>
             <ol>
-                <li>Se me borro solo</li>
-                <li>Se lo comio el perro</li>
+                <li>Anotamos qué pasó y cuándo.</li>
+                <li>Revisamos las fechas y las pruebas disponibles.</li>
+                <li>Clasificamos la excusa según el tipo de problema.</li>
+                <li>Dejamos por escrito un veredicto provisional.</li>
             </ol>
         </section>
-        <section id="estado del sistema">
-            <h2>Estado del sistema</h2>
-            <p>Sistema preparado para recibir excusas</p>
-        </section>
-        <section>
-            <a href="#Volver-inicio">Volver a inicio</a>
-        </section>
-        <section id ="expediente">
-            <div class="panel estado">
-                <div class="dato estado">
-                    <span class="etiqueta">Sistema</span>
-                    <span class="valor">Clasificada</span>
+
+        <section id="registro">
+            <h2>Registrar una excusa</h2>
+            <p>Formulario de práctica. Los datos escritos no se guardan.</p>
+
+            <form action="recibido.html" method="get">
+                <div class="campos">
+                    <label>Nombre
+                        <input type="text" autocomplete="name" minlength="2" maxlength="50" required>
+                    </label>
+                    <label>Correo
+                        <input type="email" autocomplete="email" required>
+                    </label>
+                    <label>Fecha del incidente
+                        <input type="date" required>
+                    </label>
+                    <label>Nivel de urgencia
+                        <select required>
+                            <option value="">Elige un nivel</option>
+                            <option value="bajo">Bajo</option>
+                            <option value="medio">Medio</option>
+                            <option value="alto">Alto</option>
+                        </select>
+                    </label>
                 </div>
-            <h2>Estado actual del sistema</h2>
 
-            <p>
-                etalles del expediente
-            </p>
+                <fieldset>
+                    <legend>Tipo de excusa</legend>
+                    <label><input type="radio" name="categoria" value="archivo" required> Archivo perdido</label>
+                    <label><input type="radio" name="categoria" value="plazo"> Problema con el plazo</label>
+                    <label><input type="radio" name="categoria" value="otro"> Otro motivo</label>
+                </fieldset>
 
-            <p>
+                <label for="detalle">¿Qué pasó? (20–500 caracteres)</label>
+                <textarea id="detalle" rows="5" minlength="20" maxlength="500" required></textarea>
 
-            </p>
+                <label><input type="checkbox" required> He revisado mi explicación.</label>
+                <button type="submit">Enviar excusa</button>
+            </form>
+        </section>
+
+        <section id="estado">
+            <h2>Estado del sistema</h2>
+            <dl class="tarjetas estado">
+                <div><dt>Formulario</dt><dd>Disponible</dd></div>
+                <div><dt>Expedientes de ejemplo</dt><dd>1</dd></div>
+                <div><dt>Último expediente</dt><dd>E-014</dd></div>
+            </dl>
         </section>
     </main>
 
-    <footer>
-        <p>©  Excusometro. Todos los derechos reservados por Alejandro.</p>
-        <a href="https://github.com/alesc1/RubenAlejandro_Excusometro/tree/desarrollo" target="_blank">Repositorio de Alejandro</a>
+    <footer class="contenedor pie">
+        <a href="#inicio">Volver arriba</a>
+        <a href="https://github.com/alesc1/RubenAlejandro_Excusometro/tree/desarrollo">Repositorio de Alejandro</a>
     </footer>
 </body>
-
-
-</html>d
+</html>
