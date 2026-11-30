@@ -39,9 +39,35 @@ main {
     border-radius: 5px;
 }
 
+footer a {
+    color: rgb(185, 131, 232);
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.expediente header {
+    background-image: url('../img/expediente.jpg');
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.evidencia {
+    background-color: rgb(176, 108, 153);
+    padding: 20px;
+    border-radius: 5px;
+}
+
 section {
     margin-bottom: 20px;
     padding: 20px;
     background-color: #ffffff;
+    border-radius: 5px;
+}
+.dato-estado {
+    background-color: rgb(0, 0, 0);
+    padding: 20px;
     border-radius: 5px;
 }
