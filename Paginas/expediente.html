@@ -2,43 +2,75 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="../estilos.css">
-    <title>Expediente E-014 | Excusómetro</title>
+
+    <style>
+        .fotos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+            gap: .85rem;
+        }
+
+        .fotos img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            object-fit: contain;
+            border-radius: 6px;
+            background: var(--fondo);
+        }
+    </style>
 </head>
 <body>
     <header class="cabecera">
         <div class="contenedor">
-            <h1>Expediente E-014</h1>
+            <h1>Expediente en análisis</h1>
             <p>El archivo que se borró solo</p>
         </div>
     </header>
 
     <main class="contenedor">
         <section>
-            <h2>Qué pasó</h2>
-            <p>Al preparar la entrega, un alumno abrió la carpeta de la práctica y se la encontró vacía. La tarde anterior había trabajado en un equipo del aula.</p>
+            <h2>Explicación</h2>
+            <p>El alumno dice que envió la práctica, pero el archivo no aparece en la carpeta de entrega.</p>
         </section>
 
         <section>
-            <h2>Indicios y evidencias</h2>
-            <dl class="tarjetas estado">
-                <div><dt>Carpeta de entrega</dt><dd>Estaba vacía al revisarla.</dd></div>
-                <div><dt>Copia temporal</dt><dd>Apareció un borrador en Descargas.</dd></div>
-            </dl>
+            <h2>Cosas revisadas</h2>
+            <ul>
+                <li>La carpeta de entrega estaba vacía.</li>
+                <li>En Descargas había una copia del borrador.</li>
+                <li>Junto al borrador había dos fotos de paisajes.</li>
+            </ul>
         </section>
 
         <section>
             <h2>Versión del alumno</h2>
-            <blockquote>Guardé el documento antes de cerrar, pero al día siguiente la carpeta estaba vacía.</blockquote>
+            <blockquote>«Estaba seguro de que había subido el PDF. Igual seleccioné otro archivo».</blockquote>
         </section>
 
         <section>
-            <h2>Veredicto provisional</h2>
-            <p><strong>Faltan pruebas.</strong> El borrador confirma que empezó el trabajo. Queda por comprobar si lo guardó en la carpeta de entrega.</p>
+            <h2>Pruebas</h2>
+            <div class="fotos">
+                <!-- Foto de Victor molas, CC BY-SA 3.0 -->
+                <a href="https://commons.wikimedia.org/wiki/File:Els_Encantats_i_l%27estany_de_Sant_Maurici.JPG">
+                    <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Els_Encantats_i_l%27estany_de_Sant_Maurici.JPG/960px-Els_Encantats_i_l%27estany_de_Sant_Maurici.JPG" alt="Lago de Sant Maurici">
+                </a>
+
+                <!-- Foto de David Gaya, CC BY-SA 3.0 -->
+                <a href="https://commons.wikimedia.org/wiki/File:Muntanya_Montserrat.jpg">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/Muntanya_Montserrat.jpg" alt="Montaña de Montserrat">
+                </a>
+            </div>
         </section>
 
-        <a href="../index.html#archivo">← Volver al archivo de excusas</a>
+        <section>
+            <h2>Resultado provisional</h2>
+            <p>El borrador existe, pero sigue sin aparecer la entrega.</p>
+        </section>
+
+        <a href="../index.html#archivo">← Volver al archivo</a>
     </main>
 </body>
 </html>
